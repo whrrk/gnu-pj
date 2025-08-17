@@ -1,0 +1,162 @@
+@charset "utf-8";
+.pic_lt {
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 0;
+    overflow: hidden;
+    border: 1px solid #c6cacc;
+    background: #fff;
+    border-top: 0
+}
+
+.pic_lt .lat_title {
+    display: block;
+    background: #fcfcfc;
+    padding: 0 20px;
+    line-height: 45px;
+    font-size: 1.083em;
+    border-bottom: 1px solid #e2e2e2;
+    box-shadow: 0 0 7px grey;
+    border-top: 2px solid #03799c
+}
+
+.pic_lt .lat_title a {
+    display: inline-block;
+    position: relative
+}
+
+.pic_lt .lat_title a:after {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    content: ''
+}
+
+.pic_lt .lt_more {
+    position: absolute;
+    top: 11px;
+    right: 10px;
+    display: block;
+    width: 25px;
+    line-height: 25px;
+    color: #aaa;
+    border-radius: 3px;
+    text-align: center
+}
+
+.pic_lt .lt_more:hover {
+    color: #777
+}
+
+.pic_lt ul:after {
+    display: block;
+    visibility: hidden;
+    clear: both;
+    content: ""
+}
+
+.pic_lt ul {
+    padding: 5px 5px 5px 0
+}
+
+.pic_lt li {
+    float: left;
+    width: 17.5%;
+    padding: 0 10px;
+    height: 118px
+}
+
+.pic_lt li .lt_img {
+    margin: 5px 0;
+    display: block
+}
+
+.pic_lt li .lt_img img {
+    width: 100%;
+    height: auto
+}
+
+.pic_lt li a:hover {
+    color: #a22121
+}
+
+.pic_lt li .fa-heart {
+    color: red
+}
+
+.pic_lt li .fa-lock {
+    display: inline-block;
+    line-height: 14px;
+    width: 16px;
+    font-size: .833em;
+    color: #4f818c;
+    background: #cbe3e8;
+    text-align: center;
+    border-radius: 2px;
+    font-size: 12px;
+    border: 1px solid #a2c6ce
+}
+
+.pic_lt li .new_icon {
+    display: inline-block;
+    width: 16px;
+    line-height: 16px;
+    font-size: .833em;
+    color: #ff0;
+    background: #6db142;
+    text-align: center;
+    border-radius: 2px
+}
+
+.pic_lt li .hot_icon {
+    display: inline-block;
+    width: 16px;
+    line-height: 16px;
+    font-size: .833em;
+    color: #fff;
+    background: #e52955;
+    text-align: center;
+    border-radius: 2px
+}
+
+.pic_lt li .fa-caret-right {
+    color: #bbb
+}
+
+.pic_lt .lt_cmt {
+    background: #5c85c1;
+    color: #fff;
+    font-size: 11px;
+    height: 16px;
+    line-height: 16px;
+    padding: 0 5px;
+    border-radius: 3px;
+    white-space: nowrap;
+    -webkit-box-shadow: inset 0 2px 5px rgba(255, 255, 255, .4);
+    -moz-box-shadow: inset 0 2px 5px rgba(255, 255, 255, .4);
+    box-shadow: inset 0 2px 5px rgba(255, 255, 255, .4)
+}
+
+.pic_lt .lt_date {
+    display: block;
+    margin-top: 5px;
+    color: #888
+}
+
+.popopo {
+    background-color: rgba(0, 0, 0, .75) !important;
+    color: #fff !important;
+    padding: 6px 8px;
+    line-height: 20px;
+    display: block;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    word-wrap: normal;
+    overflow: hidden;
+    display: inline-block;
+    width: 98%;
+    position: relative;
+    top: -32px
+}

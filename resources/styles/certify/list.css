@@ -1,0 +1,22 @@
+@charset "utf-8";
+
+.certify_ul {
+    display:inline-block;
+    align-content:flex-start;
+    flex-direction:column;
+    flex-wrap:wrap;
+    overflow:hidden;
+}
+
+.certify_ul li {
+    margin: 0 0 5px 5px;
+    padding: 0;
+    float: left;
+    width: 100%;
+    height: auto;
+}
+
+.certify_ul img {
+    height: auto;
+}
+

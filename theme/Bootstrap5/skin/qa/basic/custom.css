@@ -1,0 +1,62 @@
+/* 커스텀 */
+.view-icon { width: 48px; height: 48px; }
+.list-icon { width: 20px; height: 20px; vertical-align: text-bottom; }
+
+@media (max-width: 575px)
+{
+	.xs-100 { width: 100%; }
+	.xs-full {
+		width: 100vw;
+		position: relative;
+		/* margin-top: -36px; */
+		margin-left: -50vw;
+		left: 50%;
+	}
+	.xs-full td	{ padding: 8px 18px; }
+
+	.list-icon { width: 18px; height: 18px; vertical-align: text-top; }
+}
+
+.qa_list_middle {
+	max-width: 73.4%;
+}
+
+@media (max-width: 792px) {
+	.qa_list_middle {
+		max-width: 100% !important;
+		width: 100%;
+	}
+}
+
+.mtmb-30 {
+	margin-top: 30px;
+	margin-bottom: 30px;
+}
+
+.board_title {
+	width: 100%;
+	height: 35px;
+	padding: 5px 5px 5px 10px;
+	background: linear-gradient(to right, #da4453, #ef5350, #d01d33 75%, darkred);
+	color: #ffffff;
+	font-weight: 700;
+	align-content: center;
+}
+
+.view_write_quote {
+	font-size: 1rem;
+	position: relative;
+}
+
+.view_write_quote::after {
+	content: "";
+	position: absolute;
+	bottom: -7px;
+	height: 2px;
+	width: 100%;
+	background: #1b1b1b;
+}
+
+.view_write_quote + div {
+	margin-top: 20px;
+}
